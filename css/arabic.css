@@ -1,0 +1,392 @@
+/* =====================================================
+   LINGUISTIC LAWS - Arabic Stylesheet
+   RTL support and Arabic-specific styling
+   ===================================================== */
+
+/* Arabic Page Base */
+.arabic-page {
+    font-family: var(--font-arabic-ui);
+    direction: rtl;
+}
+
+.arabic-page h1,
+.arabic-page h2,
+.arabic-page h3,
+.arabic-page h4,
+.arabic-page h5,
+.arabic-page h6 {
+    font-family: var(--font-arabic);
+}
+
+/* Navigation RTL */
+.arabic-page .nav-links {
+    flex-direction: row-reverse;
+}
+
+.arabic-page .nav-logo {
+    flex-direction: row-reverse;
+}
+
+/* Hero Arabic */
+.hero-arabic {
+    text-align: right;
+}
+
+.hero-pattern-arabic {
+    position: absolute;
+    inset: 0;
+    background-image: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M30 5L35 15H25L30 5zM30 55L25 45H35L30 55zM5 30L15 25V35L5 30zM55 30L45 35V25L55 30z' fill='%23c9a227' fill-opacity='0.04'/%3E%3C/svg%3E");
+    background-size: 60px 60px;
+}
+
+.hero-title-arabic {
+    font-family: var(--font-arabic);
+    font-size: clamp(2.5rem, 7vw, 5rem);
+}
+
+.hero-calligraphy {
+    position: absolute;
+    bottom: 5%;
+    left: 5%;
+    font-family: var(--font-arabic);
+    font-size: clamp(8rem, 20vw, 16rem);
+    color: var(--color-accent);
+    opacity: 0.08;
+    line-height: 1;
+    animation: float 8s ease-in-out infinite;
+}
+
+/* Section Headers Arabic */
+.section-header-ar {
+    text-align: right;
+}
+
+.section-header-ar .section-title::after {
+    right: 0;
+    left: auto;
+}
+
+/* Overview Arabic */
+.overview-grid-ar {
+    direction: rtl;
+}
+
+.pull-quote-ar {
+    border-right: 4px solid var(--color-accent);
+    border-left: none;
+    font-family: var(--font-arabic);
+}
+
+.feature-list-ar {
+    text-align: right;
+}
+
+.feature-list-ar li {
+    flex-direction: row-reverse;
+}
+
+/* Law Cards Arabic */
+.law-header-ar {
+    flex-direction: row-reverse;
+    text-align: right;
+}
+
+.law-content-ar {
+    direction: rtl;
+}
+
+.law-formula-ar {
+    text-align: center;
+}
+
+.law-subtitle-en {
+    font-family: var(--font-body);
+    font-size: 0.8rem;
+    opacity: 0.6;
+    margin-top: var(--space-xs);
+}
+
+/* Rank Table Arabic */
+.rank-table-ar {
+    direction: rtl;
+}
+
+.rank-table-ar .rank-row {
+    grid-template-columns: 80px 1fr 60px;
+}
+
+.rank-table-ar .rank-row span:first-child {
+    text-align: right;
+}
+
+.rank-table-ar .rank-row span:last-child {
+    text-align: left;
+}
+
+/* Law Example Arabic */
+.law-example-ar h4 {
+    text-align: right;
+}
+
+/* Research Section */
+.research-section-ar {
+    background: var(--color-bg-alt);
+}
+
+.research-intro {
+    font-size: 1.15rem;
+    text-align: center;
+    max-width: 800px;
+    margin: 0 auto var(--space-3xl);
+    color: var(--color-text-light);
+}
+
+.research-areas {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: var(--space-xl);
+}
+
+.research-card {
+    background: var(--color-bg);
+    padding: var(--space-xl);
+    border-radius: 8px;
+    border: 1px solid var(--color-border);
+    text-align: right;
+    transition: all var(--transition-base);
+}
+
+.research-card:hover {
+    transform: translateY(-4px);
+    box-shadow: var(--shadow-md);
+    border-color: var(--color-accent);
+}
+
+.research-icon {
+    font-size: 2.5rem;
+    margin-bottom: var(--space-md);
+}
+
+.research-card h3 {
+    font-family: var(--font-arabic);
+    font-size: 1.2rem;
+    margin-bottom: var(--space-sm);
+    color: var(--color-primary-dark);
+}
+
+.research-card p {
+    font-size: 0.95rem;
+    color: var(--color-text-light);
+    margin: 0;
+    line-height: 1.8;
+}
+
+/* Morphology Section */
+.morphology-section {
+    background: var(--color-bg);
+}
+
+.morphology-content {
+    display: grid;
+    grid-template-columns: 1.5fr 1fr;
+    gap: var(--space-3xl);
+    align-items: start;
+}
+
+.morphology-text {
+    text-align: right;
+}
+
+.morphology-text > p {
+    font-size: 1.1rem;
+    line-height: 1.9;
+    color: var(--color-text);
+}
+
+.morphology-example {
+    background: var(--color-bg-alt);
+    padding: var(--space-xl);
+    border-radius: 8px;
+    margin-top: var(--space-xl);
+}
+
+.morphology-example h4 {
+    font-family: var(--font-arabic);
+    font-size: 1rem;
+    color: var(--color-accent-dark);
+    margin-bottom: var(--space-lg);
+    text-align: right;
+}
+
+.root-example {
+    text-align: center;
+}
+
+.root-base {
+    background: var(--color-primary-dark);
+    color: var(--color-text-inverse);
+    padding: var(--space-lg);
+    border-radius: 8px;
+    margin-bottom: var(--space-xl);
+}
+
+.root-letters {
+    font-family: var(--font-arabic);
+    font-size: 2.5rem;
+    font-weight: 700;
+    display: block;
+    margin-bottom: var(--space-sm);
+    letter-spacing: 0.5em;
+    color: var(--color-accent);
+}
+
+.root-meaning {
+    font-size: 0.9rem;
+    opacity: 0.8;
+}
+
+.derivations {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: var(--space-md);
+}
+
+.derivation {
+    background: var(--color-bg);
+    padding: var(--space-md);
+    border-radius: 6px;
+    border: 1px solid var(--color-border);
+    text-align: center;
+    transition: all var(--transition-base);
+}
+
+.derivation:hover {
+    border-color: var(--color-accent);
+    transform: translateY(-2px);
+}
+
+.derived-word {
+    font-family: var(--font-arabic);
+    font-size: 1.5rem;
+    font-weight: 600;
+    color: var(--color-primary);
+    display: block;
+    margin-bottom: var(--space-xs);
+}
+
+.derived-meaning {
+    font-size: 0.8rem;
+    color: var(--color-text-muted);
+}
+
+/* Morphology Implications */
+.morphology-implications {
+    background: var(--color-primary-dark);
+    color: var(--color-text-inverse);
+    padding: var(--space-xl);
+    border-radius: 8px;
+    text-align: right;
+}
+
+.morphology-implications h4 {
+    font-family: var(--font-arabic);
+    font-size: 1rem;
+    color: var(--color-accent);
+    margin-bottom: var(--space-lg);
+    padding-bottom: var(--space-sm);
+    border-bottom: 1px solid rgba(255,255,255,0.2);
+}
+
+.implications-list {
+    list-style: none;
+}
+
+.implications-list li {
+    margin-bottom: var(--space-md);
+    padding-right: var(--space-lg);
+    position: relative;
+    font-size: 0.95rem;
+    line-height: 1.7;
+}
+
+.implications-list li::before {
+    content: '◈';
+    position: absolute;
+    right: 0;
+    color: var(--color-accent);
+}
+
+.implications-list strong {
+    color: var(--color-accent);
+    font-weight: 600;
+}
+
+/* English CTA */
+.english-cta {
+    background: var(--color-primary);
+}
+
+.english-cta-content {
+    flex-direction: row-reverse;
+    text-align: right;
+}
+
+.english-cta .btn-primary svg {
+    transform: scaleX(-1);
+}
+
+/* Footer Arabic */
+.site-footer-ar {
+    direction: rtl;
+}
+
+.site-footer-ar .footer-brand {
+    flex-direction: row-reverse;
+}
+
+/* =====================================================
+   RESPONSIVE ARABIC
+   ===================================================== */
+@media (max-width: 1024px) {
+    .research-areas {
+        grid-template-columns: 1fr;
+    }
+    
+    .morphology-content {
+        grid-template-columns: 1fr;
+    }
+    
+    .derivations {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 768px) {
+    .hero-title-arabic {
+        font-size: clamp(2rem, 6vw, 3.5rem);
+    }
+    
+    .hero-calligraphy {
+        font-size: clamp(5rem, 15vw, 10rem);
+    }
+    
+    .derivations {
+        grid-template-columns: 1fr 1fr;
+    }
+    
+    .english-cta-content {
+        flex-direction: column;
+        text-align: center;
+    }
+}
+
+@media (max-width: 480px) {
+    .derivations {
+        grid-template-columns: 1fr;
+    }
+    
+    .root-letters {
+        font-size: 2rem;
+        letter-spacing: 0.3em;
+    }
+}
